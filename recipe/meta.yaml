@@ -3,7 +3,7 @@
 
 package:
   name: r-performanceanalytics
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: fc801d39382818cd3a7052326b45d078302aef4d290c85dab83498ed4516d58d
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
